@@ -1,10 +1,10 @@
 
 #include "motor_controller.h"
 
-// PID constants
-float Kp = 1.0;
-float Ki = 0.1;
-float Kd = 0.05;
+// PID constants for Motor X
+float Kp = 2.5; // Tuned for Motor X
+float Ki = 0.2; // Tuned for Motor X
+float Kd = 0.1; // Tuned for Motor X
 
 // Other motor control variables
 int motor_speed = 0;
